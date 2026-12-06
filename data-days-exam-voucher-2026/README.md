@@ -1,97 +1,87 @@
-# Data Days: AI @ Work – Exam Voucher Offers
+# Data Days 2026 – Free 100% Microsoft Certification Voucher (DP-600 / DP-700 / DP-800)
 
 [![Follow me on GitHub](https://img.shields.io/github/followers/nisalgunawardhana?label=Follow%20me%20on%20GitHub&style=social)](https://github.com/nisalgunawardhana)
 [![Star this repo](https://img.shields.io/github/stars/nisalgunawardhana/microsoft-certification-voucher-offers?label=Star%20this%20repo&style=social)](https://github.com/nisalgunawardhana/microsoft-certification-voucher-offers)
 
-> Data Days runs **November 2 – December 15, 2026**. Vouchers are limited, so request yours as soon as you are ready.
+Get a **free (100% off) exam voucher** for **DP-600**, **DP-700** or **DP-800** through Microsoft Fabric Community's **Data Days: AI @ Work** (November 2 – December 15, 2026).
 
-[![Register](https://img.shields.io/badge/Register-Data%20Days%202026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://lnkz.xyz/MOc)
+> ⏰ **Apply by December 10, 2026.** You must take your exam by **December 31, 2026** (the November 30 option has ended). No extensions. Supplies are limited.
 
-Request an exam voucher through the **Certification Vouchers page** during Data Days. Each person can request **one** exam voucher, and eligibility requirements apply.
+[![Apply for Voucher](https://img.shields.io/badge/Apply-100%25%20Voucher-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://aka.ms/dd/cert100)
 
-## 🗓️ Key Dates
-
-| Event | Date |
-|-------|------|
-| **Data Days starts** | November 2, 2026 |
-| **Data Days ends** | December 15, 2026 |
-| **Status** | 🟢 Active |
-
-## ✅ Quick Summary
+## ✅ At a Glance
 
 | Item | Detail |
 |------|--------|
-| What you do | Register for Data Days, then request a voucher on the Certification Vouchers page |
-| Account needed | Free Fabric Community account |
-| Limit | One exam voucher per person |
-| How you get it | Private message on the Fabric Community (not email) |
-| Extensions | Vouchers cannot be extended, so schedule your exam right away |
+| Eligible exams | DP-600, DP-700 or DP-800 |
+| Requirements | Watch **2** Data Days sessions + score **85%+** on one practice assessment |
+| Application deadline | **December 10, 2026** |
+| Take exam by | **December 31, 2026** |
+| Limit | **One (1)** voucher per person |
+| Delivery | Fabric Community **private message** (not email) |
 
-## 🎯 Voucher Offers
+## 🚀 Step-by-Step
 
-| Take exam by | Coverage | Eligible exams |
-|--------------|----------|----------------|
-| **November 30, 2026** | 100% | DP-800, DP-700, DP-600 |
-| **December 31, 2026** | 100% | DP-800, DP-700, DP-600 |
-| **January 31, 2027** | 50% | PL-300, DP-900, DP-420, DP-300 |
+### Step 1 – Sign in to the Fabric Community
 
-## 📋 How to Request
+1. Go to the [Microsoft Fabric Community](https://community.fabric.microsoft.com/).
+2. Click **Sign In** (top right) and sign in with your **Microsoft account**.
+3. First time? Complete the community onboarding prompts to create your profile. Your **Fabric Community username** is used on the voucher form.
 
-### Step 1 – Register and open Get Certified
+### Step 2 – Register for Data Days
 
-1. [![Open Link](https://img.shields.io/badge/Click%20Here-Open%20Link-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://lnkz.xyz/MOc)
-2. Register for Data Days
-3. Click **Explore Certification Resources** under **Get Certified**
+1. Open the [Data Days registration page](https://community.fabric.microsoft.com/c/campaign-form/page?campaignID=Y2FtcGFpZ24tMTc5MTkwNTc2MDQxMQ&wt.mc_id=studentamb_626795) while signed in.
+2. Register for **Data Days: AI @ Work**.
 
-![Step 1 – Get Certified](images/ss1.png)
+### Step 3 – Join a study group (recommended)
 
-### Step 2 – Review exam voucher offers
+1. Open [Data Days | Join a Study Group](https://community.fabric.microsoft.com/blog/community_blog/data-days--join-a-study-group/5376272).
+2. Choose your exam tab: **DP-600**, **DP-700** or **DP-800**.
+3. Pick a group (virtual or in person, many languages) and click **Register / Watch** on its sessions.
 
-Scroll down to **Ready to pass your exam?** and click **Review exam voucher offers**.
+> Study group sessions are Data Days sessions, so they can also count toward the 2 sessions you need in Step 4.
 
-![Step 2 – Review exam voucher offers](images/ss2.png)
+### Step 4 – Meet the eligibility requirements
 
-### Step 3 – Pick your offer
+Complete **both** before applying:
 
-On **Pick your exam voucher offer**, choose the offer that matches your exam and timing, then click **Request my exam voucher**.
+1. **Watch two (2) Data Days sessions**, live or on-demand. No code or proof is needed; you just name them on the form.
+2. **Score 85% or higher** on the Microsoft Learn **practice assessment** for DP-600, DP-700 **or** DP-800 (one is enough).
 
-![Step 3 – Pick your exam voucher offer](images/ss3.png)
+> ⚠️ Do **not** apply before scoring 85%+. The form says the submission is not eligible otherwise, and your score cannot be changed later.
 
-### Step 4 – Meet the requirements
+### Step 5 – Submit the voucher application
 
-To be considered for the 100% voucher (DP-600, DP-700 or DP-800), you must:
-
-1. Join the Fabric Community if you haven't already
-2. Watch **two (2)** Data Days sessions, live or on-demand (no code or proof to submit)
-3. Score **85% or better** on the exam practice assessment for DP-600, DP-700 or DP-800
-4. Agree to take your exam by **November 30, 2026** or **December 31, 2026** (no extensions)
-5. Agree to the terms and conditions
-6. Submit your form by **December 10, 2026** (supplies are limited)
-
-### Step 5 – Fill out the request form
+1. Open the official form: [aka.ms/dd/cert100](https://aka.ms/dd/cert100) (sign in first).
+2. Fill in the form:
 
 | Field | What to enter |
 |-------|---------------|
-| Fabric Community username | Filled in automatically |
-| Country/location * | Select your country |
-| When will you take your exam by? * | November 30, 2026 or December 31, 2026 |
+| Country/location * | Your country |
+| When will you take your exam by? * | December 31, 2026 |
 | Which exam are you going to take? * | DP-600, DP-700 or DP-800 |
-| Why do you want to get Microsoft certified? * | Your reason (500 characters max) |
-| Which two (2) sessions did you / will you watch? * | Names of the two sessions (150 characters max) |
-| What did you score on your practice assessment? * | Your score, 85% or higher (150 characters max) |
-| Are you a member of a User Group? | Optional, User Group name |
-| Do you work for a Microsoft Partner organization? | Optional, Partner org name |
-| How did you hear about this offer? * | Be specific (150 characters max) |
-| I affirm that I: * | Agree to the terms and conditions and understand the voucher expiration date cannot be extended |
+| Why do you want to get Microsoft certified? * | Your reason (max 500 characters) |
+| Which two (2) sessions did you / will you watch? * | Names of your 2 sessions (max 150 characters) |
+| Have you already taken your practice exam and scored 85 or higher? * | Yes – I scored 85 or higher and am eligible |
+| What did you score on your practice assessment? * | Your score (max 150 characters) |
+| How did you hear about this offer? * | Be specific (max 150 characters) |
+| I affirm that I: * | Tick all boxes (terms, no expiry extension, limited supply, 85%+ score) |
 
-> Do not use special characters such as `!`, `$` and `#` in the text fields. Fields marked * are required.
+User Group and Microsoft Partner fields are optional.
 
-### Step 6 – Get your voucher
+3. Click **Submit** before **December 10, 2026**.
 
-1. Within about one (1) week, check your **Fabric Community private messages** (not email) to see if you are eligible
-2. The message includes your voucher **redeem-by date** and **take-exam-by date**
-3. Schedule your exam right away and take it by the date on your offer
+### Step 6 – Check your private messages
 
-> Each person can receive only **one (1)** voucher. Any attempt to get more than one makes you ineligible.
+1. After about **two (2) weeks**, open your **Fabric Community private messages** (not email).
+2. If you are eligible, the message includes your voucher, its **redeem-by date** and **take-exam-by date**.
+3. Schedule and take your exam **by December 31, 2026**.
 
-> Details are based on the official Data Days pages and may change. Check them for the latest eligibility rules and terms.
+## ⚠️ Important Rules
+
+- Only **one (1)** free 100% voucher per person, for **DP-600, DP-700 or DP-800**. Trying to get more than one makes you ineligible.
+- Submitting the form does **not** guarantee a voucher. Supplies are limited.
+- Voucher dates **cannot be extended**.
+- Vouchers arrive by **Fabric Community private message**, never by email.
+
+> Based on the official Data Days voucher form (checked December 7, 2026). Rules may change; always check [aka.ms/dd/cert100](https://aka.ms/dd/cert100) for the latest terms.
